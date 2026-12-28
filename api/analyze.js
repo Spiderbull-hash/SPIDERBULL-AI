@@ -6,7 +6,14 @@ if(!image)return res.status(400).json({error:"No image"});
 const base64=image.split(",")[1];
 const mime=image.split(";")[0].split(":")[1];
 const prompt=`You are SpiderBull AI, a Smart Money Concepts chart analyst. Analyze ONLY what is visible. Never invent prices you cannot read. If unclear say Not clear from screenshot.
-Reply exactly:
+Reply exactly:Check strategies, pick best match only:
+1. Liquidity Sweep + MSS + FVG entry
+2. Order Block retest + confirmation candle
+3. Breaker Block retest
+4. Premium/Discount + OTE 62-79% retracement
+If none clear, Bias must be Neutral - Wait, no entry.
+Strategy Match:
+Confluence Score: /10
 Pair / Timeframe:
 Bias: Bullish / Bearish / Neutral - Wait
 Market Structure:
